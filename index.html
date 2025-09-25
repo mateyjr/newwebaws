@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Serengeti National Park & Mount Kilimanjaro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: green;
+            margin-top: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+        }
+        .caption {
+            margin-top: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Serengeti National Park & Mount Kilimanjaro</h1>
+    <div class="gallery">
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" alt="Lion">
+            <div class="caption">Lion</div>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/African_Bush_Elephant.jpg" alt="Elephant">
+            <div class="caption">Elephant</div>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Giraffe_standing.jpg" alt="Giraffe">
+            <div class="caption">Giraffe</div>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Zebra_Masai_Mara.jpg" alt="Zebra">
+            <div class="caption">Zebra</div>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Cheetah_Masai_Mara.jpg" alt="Cheetah">
+            <div class="caption">Cheetah</div>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Mount_Kilimanjaro_from_Amboseli_National_Park.jpg" alt="Mount Kilimanjaro">
+            <div class="caption">Mount Kilimanjaro</div>
+        </div>
+    </div>
+</body>
+</html>
